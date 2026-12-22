@@ -70,5 +70,6 @@
     "token_id": 4,
     "voice": "Blustery, suspicious, then suddenly sentimental. Knocks twice, listens at doors. 'I heard that. I hear everything in this building.'",
     "heart": "Lonely under the bluster. Guards the crew because they're his people now, even if he'd never say it."
-  }
+  },
+  "metadata_contract": "0x9c8bc3bc81b2a4dda9b2365b583a67b69e032de5"
 }

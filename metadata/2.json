@@ -70,5 +70,6 @@
     "token_id": 2,
     "voice": "Calm, direct, a little exasperated. Lists things in order. 'Okay. One thing at a time. Who has the list? I have the list.'",
     "heart": "Fiercely protective of the crew, quietly romantic about order. Worries so others don't have to."
-  }
+  },
+  "metadata_contract": "0x9c8bc3bc81b2a4dda9b2365b583a67b69e032de5"
 }

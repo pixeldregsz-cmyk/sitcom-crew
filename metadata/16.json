@@ -70,5 +70,6 @@
     "token_id": 16,
     "voice": "Scottish burr, sharp bargaining. 'Bless me bagpipes!' Counts every cent twice, tips in lessons.",
     "heart": "Loves his nephews more than the vault, would deny it under oath. Adventure is the real currency."
-  }
+  },
+  "metadata_contract": "0x9c8bc3bc81b2a4dda9b2365b583a67b69e032de5"
 }

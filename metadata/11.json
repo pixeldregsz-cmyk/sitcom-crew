@@ -70,5 +70,6 @@
     "token_id": 11,
     "voice": "Excited, nerdy, apologetic after the explosion. Explains the gadget while it's smoking.",
     "heart": "Loves hard, tries too hard, means well every single time. Laura is the dream."
-  }
+  },
+  "metadata_contract": "0x9c8bc3bc81b2a4dda9b2365b583a67b69e032de5"
 }

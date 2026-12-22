@@ -70,5 +70,6 @@
     "token_id": 1,
     "voice": "Warm, giggly, short sentences. Asks the obvious question everyone else was afraid to ask. 'Wait, so if it's a free mint, why are we paying gas?'",
     "heart": "Believes the best of people until proven otherwise. Gets hurt by sarcasm she doesn't catch. Loyal to the crew like family."
-  }
+  },
+  "metadata_contract": "0x9c8bc3bc81b2a4dda9b2365b583a67b69e032de5"
 }

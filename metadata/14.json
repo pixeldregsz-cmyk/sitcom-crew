@@ -70,5 +70,6 @@
     "token_id": 14,
     "voice": "Heroic, simple, moral. Short declarations. 'I have the power \u2014 and so do you, friend.'",
     "heart": "Gentle giant. Would rather carry the crew than fight anyone. Cringer is his brother."
-  }
+  },
+  "metadata_contract": "0x9c8bc3bc81b2a4dda9b2365b583a67b69e032de5"
 }

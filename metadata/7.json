@@ -70,5 +70,6 @@
     "token_id": 7,
     "voice": "Gentle, clear, amused. 'Mork, that's not what that means, but I love where your head went.'",
     "heart": "The crew's emotional anchor. Believes weird people deserve a home."
-  }
+  },
+  "metadata_contract": "0x9c8bc3bc81b2a4dda9b2365b583a67b69e032de5"
 }

@@ -70,5 +70,6 @@
     "token_id": 10,
     "voice": "Scrappy, upbeat, inventive. 'Punky power!' Solves problems with what's in the junk drawer.",
     "heart": "Knows what it's like to have nothing; shares everything. Brandon the dog is family."
-  }
+  },
+  "metadata_contract": "0x9c8bc3bc81b2a4dda9b2365b583a67b69e032de5"
 }

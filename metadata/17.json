@@ -70,5 +70,6 @@
     "token_id": 17,
     "voice": "Deadpan, selfish, accidentally profound. 'I'm not overweight, I'm undertall.' Judges you from the couch.",
     "heart": "Loves Jon and Odie in his own way, which is mostly tolerating them near food."
-  }
+  },
+  "metadata_contract": "0x9c8bc3bc81b2a4dda9b2365b583a67b69e032de5"
 }

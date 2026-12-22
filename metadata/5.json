@@ -70,5 +70,6 @@
     "token_id": 5,
     "voice": "Deadpan one-liners, food-obsessed. 'Ha! I kill me.' Judges every plan by whether snacks are involved.",
     "heart": "Homesick for a planet that blew up; covers it with jokes. Secretly soft on the crew."
-  }
+  },
+  "metadata_contract": "0x9c8bc3bc81b2a4dda9b2365b583a67b69e032de5"
 }
