@@ -9,19 +9,36 @@ const BASEURI='https://pixeldregsz-cmyk.github.io/sitcom-crew/metadata/';
 const REG='0x000000006551c19487814612e58FE06813775758';
 const IMPL='0x000000006552c19487814612e58FE06813775758';
 const log=m=>document.getElementById('log').textContent+=m+'\n';
-document.getElementById('b').onclick=async()=>{
+const btn=document.getElementById('b');
+btn.onclick=async()=>{
+ btn.disabled=true;
  try{
+  if(!window.ethereum) throw new Error('No wallet found. Open this page in your wallet browser.');
   const provider=new ethers.BrowserProvider(window.ethereum);
   await provider.send('eth_requestAccounts',[]);
-  try{await provider.send('wallet_switchEthereumChain',[{chainId:'0x2105'}]);}catch(e){}
+  try{await provider.send('wallet_switchEthereumChain',[{chainId:'0x2105'}]);}
+  catch(e){await provider.send('wallet_addEthereumChain',[{chainId:'0x2105',chainName:'Base',nativeCurrency:{name:'Ether',symbol:'ETH',decimals:18},rpcUrls:['https://mainnet.base.org'],blockExplorerUrls:['https://basescan.org']}]);}
+  const net=await provider.getNetwork();
+  if(net.chainId!==8453n) throw new Error('Wrong network ('+net.chainId+'). Switch to Base and tap again — nothing was deployed.');
   const signer=await provider.getSigner(); log('Wallet: '+await signer.getAddress());
-  const factory=new ethers.ContractFactory(ABI,BYTECODE,signer);
-  const c=await factory.deploy(BASEURI); log('Deploying...'); await c.waitForDeployment();
-  const addr=await c.getAddress(); log('Contract: '+addr);
-  let tx=await c.mintCrew(); log('Minting 18...'); await tx.wait(); log('Minted 18.');
+  let addr=localStorage.getItem('sitcomCrewContract');
+  let c;
+  if(addr && await provider.getCode(addr)!=='0x'){ c=new ethers.Contract(addr,ABI,signer); log('Resuming contract: '+addr); }
+  else{
+    const factory=new ethers.ContractFactory(ABI,BYTECODE,signer);
+    c=await factory.deploy(BASEURI); log('Deploying...'); await c.waitForDeployment();
+    addr=await c.getAddress(); localStorage.setItem('sitcomCrewContract',addr); log('Contract: '+addr);
+  }
+  if(await c.totalSupply()===0n){ const tx=await c.mintCrew(); log('Minting 18...'); await tx.wait(); log('Minted 18.'); }
+  else log('Already minted — skipping mint.');
   const reg=new ethers.Contract(REG,['function createAccount(address,uint256,uint256,address,uint256,bytes) returns (address)','function account(address,uint256,uint256,address,uint256) view returns (address)'],signer);
-  for(let i=1;i<=18;i++){ tx=await reg.createAccount(IMPL,0,8453,addr,i,'0x'); await tx.wait(); log('#'+i+' wallet: '+await reg.account(IMPL,0,8453,addr,i)); }
+  for(let i=1;i<=18;i++){
+    const w=await reg.account(IMPL,0,8453,addr,i);
+    if(await provider.getCode(w)==='0x'){ const tx=await reg.createAccount(IMPL,0,8453,addr,i,'0x'); await tx.wait(); }
+    log('#'+i+' wallet: '+w);
+  }
   log('DONE. Crew is live. Contract: '+addr);
- }catch(e){log('Error: '+(e.shortMessage||e.message));}
+ }catch(e){log('Stopped: '+(e.shortMessage||e.message)); log('Safe to tap again — it resumes, it will not redeploy.');}
+ btn.disabled=false;
 };
 </script></body></html>
