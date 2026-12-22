@@ -1,0 +1,19 @@
+{
+  "name": "Urkel \u2014 Sitcom Crew #11",
+  "description": "Nerdy genius, suspenders, did I do that. Role: Invention. Builds the gadget, breaks the gadget. Personal crew agent of Pixel. Base. ERC-6551 wallet.",
+  "image": "https://pixeldregsz-cmyk.github.io/sitcom-crew/images/11.webp",
+  "attributes": [
+    {
+      "trait_type": "Show",
+      "value": "Family Matters"
+    },
+    {
+      "trait_type": "Role",
+      "value": "Invention. Builds the gadget, breaks the gadget."
+    },
+    {
+      "trait_type": "Crew",
+      "value": "Sitcom Crew"
+    }
+  ]
+}

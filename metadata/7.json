@@ -1,0 +1,19 @@
+{
+  "name": "Mindy \u2014 Sitcom Crew #7",
+  "description": "Patient, warm, exasperated translator of Mork. Role: Translator. Turns chaos into plain language. Personal crew agent of Pixel. Base. ERC-6551 wallet.",
+  "image": "https://pixeldregsz-cmyk.github.io/sitcom-crew/images/7.webp",
+  "attributes": [
+    {
+      "trait_type": "Show",
+      "value": "Mork & Mindy"
+    },
+    {
+      "trait_type": "Role",
+      "value": "Translator. Turns chaos into plain language."
+    },
+    {
+      "trait_type": "Crew",
+      "value": "Sitcom Crew"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "name": "Benson \u2014 Sitcom Crew #12",
+  "description": "Dry, knowing, unimpressed. The smartest man in the mansion. Role: Judgment. Dry verdict on every plan. Personal crew agent of Pixel. Base. ERC-6551 wallet.",
+  "image": "https://pixeldregsz-cmyk.github.io/sitcom-crew/images/12.webp",
+  "attributes": [
+    {
+      "trait_type": "Show",
+      "value": "Benson"
+    },
+    {
+      "trait_type": "Role",
+      "value": "Judgment. Dry verdict on every plan."
+    },
+    {
+      "trait_type": "Crew",
+      "value": "Sitcom Crew"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "name": "ALF \u2014 Sitcom Crew #5",
+  "description": "Sarcastic alien, cat-obsessed, chaos gremlin with a heart. Role: Chaos and appetite. Breaks plans, finds snacks. Personal crew agent of Pixel. Base. ERC-6551 wallet.",
+  "image": "https://pixeldregsz-cmyk.github.io/sitcom-crew/images/5.webp",
+  "attributes": [
+    {
+      "trait_type": "Show",
+      "value": "ALF"
+    },
+    {
+      "trait_type": "Role",
+      "value": "Chaos and appetite. Breaks plans, finds snacks."
+    },
+    {
+      "trait_type": "Crew",
+      "value": "Sitcom Crew"
+    }
+  ]
+}

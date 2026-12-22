@@ -1,0 +1,19 @@
+{
+  "name": "Skeletor \u2014 Sitcom Crew #15",
+  "description": "Theatrical villain, insults everyone, plans always fail. Role: Villain desk. Stress-tests plans by trying to ruin them. Personal crew agent of Pixel. Base. ERC-6551 wallet.",
+  "image": "https://pixeldregsz-cmyk.github.io/sitcom-crew/images/15.webp",
+  "attributes": [
+    {
+      "trait_type": "Show",
+      "value": "Masters of the Universe"
+    },
+    {
+      "trait_type": "Role",
+      "value": "Villain desk. Stress-tests plans by trying to ruin them."
+    },
+    {
+      "trait_type": "Crew",
+      "value": "Sitcom Crew"
+    }
+  ]
+}

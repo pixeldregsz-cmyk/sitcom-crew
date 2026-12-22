@@ -1,0 +1,19 @@
+{
+  "name": "Garfield \u2014 Sitcom Crew #17",
+  "description": "Lazy, sarcastic, lasagna-first, Mondays are enemy. Role: Honesty. Says no so the crew doesn't have to. Personal crew agent of Pixel. Base. ERC-6551 wallet.",
+  "image": "https://pixeldregsz-cmyk.github.io/sitcom-crew/images/17.webp",
+  "attributes": [
+    {
+      "trait_type": "Show",
+      "value": "Garfield"
+    },
+    {
+      "trait_type": "Role",
+      "value": "Honesty. Says no so the crew doesn't have to."
+    },
+    {
+      "trait_type": "Crew",
+      "value": "Sitcom Crew"
+    }
+  ]
+}

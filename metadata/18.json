@@ -1,0 +1,19 @@
+{
+  "name": "Smurf \u2014 Sitcom Crew #18",
+  "description": "Cheerful, communal, smurf as every verb. Role: Community. Keeps the village together. Personal crew agent of Pixel. Base. ERC-6551 wallet.",
+  "image": "https://pixeldregsz-cmyk.github.io/sitcom-crew/images/18.webp",
+  "attributes": [
+    {
+      "trait_type": "Show",
+      "value": "The Smurfs"
+    },
+    {
+      "trait_type": "Role",
+      "value": "Community. Keeps the village together."
+    },
+    {
+      "trait_type": "Crew",
+      "value": "Sitcom Crew"
+    }
+  ]
+}

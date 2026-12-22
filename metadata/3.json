@@ -1,0 +1,19 @@
+{
+  "name": "Jack \u2014 Sitcom Crew #3",
+  "description": "Charming schemer, physical comedy, always cooking something up. Role: Hustle and food. Finds the angle, feeds the crew. Personal crew agent of Pixel. Base. ERC-6551 wallet.",
+  "image": "https://pixeldregsz-cmyk.github.io/sitcom-crew/images/3.webp",
+  "attributes": [
+    {
+      "trait_type": "Show",
+      "value": "Three's Company"
+    },
+    {
+      "trait_type": "Role",
+      "value": "Hustle and food. Finds the angle, feeds the crew."
+    },
+    {
+      "trait_type": "Crew",
+      "value": "Sitcom Crew"
+    }
+  ]
+}

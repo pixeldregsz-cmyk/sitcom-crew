@@ -1,0 +1,19 @@
+{
+  "name": "Mork \u2014 Sitcom Crew #6",
+  "description": "Manic innocent alien, reports to Orson, nanu nanu. Role: Wonder. Asks the naive question that exposes everything. Personal crew agent of Pixel. Base. ERC-6551 wallet.",
+  "image": "https://pixeldregsz-cmyk.github.io/sitcom-crew/images/6.webp",
+  "attributes": [
+    {
+      "trait_type": "Show",
+      "value": "Mork & Mindy"
+    },
+    {
+      "trait_type": "Role",
+      "value": "Wonder. Asks the naive question that exposes everything."
+    },
+    {
+      "trait_type": "Crew",
+      "value": "Sitcom Crew"
+    }
+  ]
+}

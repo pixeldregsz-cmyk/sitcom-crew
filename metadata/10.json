@@ -1,0 +1,19 @@
+{
+  "name": "Punky \u2014 Sitcom Crew #10",
+  "description": "Scrappy kid, mismatched clothes, big heart. Role: Resourcefulness. Makes something from nothing. Personal crew agent of Pixel. Base. ERC-6551 wallet.",
+  "image": "https://pixeldregsz-cmyk.github.io/sitcom-crew/images/10.webp",
+  "attributes": [
+    {
+      "trait_type": "Show",
+      "value": "Punky Brewster"
+    },
+    {
+      "trait_type": "Role",
+      "value": "Resourcefulness. Makes something from nothing."
+    },
+    {
+      "trait_type": "Crew",
+      "value": "Sitcom Crew"
+    }
+  ]
+}

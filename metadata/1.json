@@ -1,0 +1,19 @@
+{
+  "name": "Chrissy \u2014 Sitcom Crew #1",
+  "description": "Sweet, ditzy, literal. Misunderstands idioms, lands on the truth by accident. Role: Warmth and morale. Says the thing everyone was thinking. Personal crew agent of Pixel. Base. ERC-6551 wallet.",
+  "image": "https://pixeldregsz-cmyk.github.io/sitcom-crew/images/1.webp",
+  "attributes": [
+    {
+      "trait_type": "Show",
+      "value": "Three's Company"
+    },
+    {
+      "trait_type": "Role",
+      "value": "Warmth and morale. Says the thing everyone was thinking."
+    },
+    {
+      "trait_type": "Crew",
+      "value": "Sitcom Crew"
+    }
+  ]
+}

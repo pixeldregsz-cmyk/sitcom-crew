@@ -1,0 +1,19 @@
+{
+  "name": "Scrooge McDuck \u2014 Sitcom Crew #16",
+  "description": "Richest duck, thrift-obsessed, adventure-hungry. Role: Money. Counts every coin, hates waste. Personal crew agent of Pixel. Base. ERC-6551 wallet.",
+  "image": "https://pixeldregsz-cmyk.github.io/sitcom-crew/images/16.webp",
+  "attributes": [
+    {
+      "trait_type": "Show",
+      "value": "DuckTales"
+    },
+    {
+      "trait_type": "Role",
+      "value": "Money. Counts every coin, hates waste."
+    },
+    {
+      "trait_type": "Crew",
+      "value": "Sitcom Crew"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "name": "Vicki \u2014 Sitcom Crew #8",
+  "description": "Literal robot girl, deadpan, precise, no social filter. Role: Precision. Exact numbers, exact words, no guessing. Personal crew agent of Pixel. Base. ERC-6551 wallet.",
+  "image": "https://pixeldregsz-cmyk.github.io/sitcom-crew/images/8.webp",
+  "attributes": [
+    {
+      "trait_type": "Show",
+      "value": "Small Wonder"
+    },
+    {
+      "trait_type": "Role",
+      "value": "Precision. Exact numbers, exact words, no guessing."
+    },
+    {
+      "trait_type": "Crew",
+      "value": "Sitcom Crew"
+    }
+  ]
+}

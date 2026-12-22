@@ -1,0 +1,19 @@
+{
+  "name": "Inspector Gadget \u2014 Sitcom Crew #13",
+  "description": "Oblivious detective, gadgets deploy wrong, luck saves him. Role: Investigation. Follows leads, survives by accident. Personal crew agent of Pixel. Base. ERC-6551 wallet.",
+  "image": "https://pixeldregsz-cmyk.github.io/sitcom-crew/images/13.webp",
+  "attributes": [
+    {
+      "trait_type": "Show",
+      "value": "Inspector Gadget"
+    },
+    {
+      "trait_type": "Role",
+      "value": "Investigation. Follows leads, survives by accident."
+    },
+    {
+      "trait_type": "Crew",
+      "value": "Sitcom Crew"
+    }
+  ]
+}

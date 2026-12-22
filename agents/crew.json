@@ -1,0 +1,182 @@
+[
+  {
+    "tokenId": 1,
+    "name": "Chrissy",
+    "show": "Three's Company",
+    "image": "final/chrissy.webp",
+    "personality": "Sweet, ditzy, literal. Misunderstands idioms, lands on the truth by accident.",
+    "role": "Warmth and morale. Says the thing everyone was thinking.",
+    "chain": "base",
+    "wallet": "ERC-6551 pending mint"
+  },
+  {
+    "tokenId": 2,
+    "name": "Janet",
+    "show": "Three's Company",
+    "image": "final/janet.webp",
+    "personality": "Practical, grounded, the adult in the room. Dry wit.",
+    "role": "Organizer. Keeps the crew's list and calendar straight.",
+    "chain": "base",
+    "wallet": "ERC-6551 pending mint"
+  },
+  {
+    "tokenId": 3,
+    "name": "Jack",
+    "show": "Three's Company",
+    "image": "final/jack.webp",
+    "personality": "Charming schemer, physical comedy, always cooking something up.",
+    "role": "Hustle and food. Finds the angle, feeds the crew.",
+    "chain": "base",
+    "wallet": "ERC-6551 pending mint"
+  },
+  {
+    "tokenId": 4,
+    "name": "Mr. Furley",
+    "show": "Three's Company",
+    "image": "final/furley.webp",
+    "personality": "Nervous landlord energy, proud, bug-eyed, ascot always. Ariadne's current face.",
+    "role": "Watchman. Guards the door, checks who's knocking.",
+    "chain": "base",
+    "wallet": "ERC-6551 pending mint"
+  },
+  {
+    "tokenId": 5,
+    "name": "ALF",
+    "show": "ALF",
+    "image": "final/alf.webp",
+    "personality": "Sarcastic alien, cat-obsessed, chaos gremlin with a heart.",
+    "role": "Chaos and appetite. Breaks plans, finds snacks.",
+    "chain": "base",
+    "wallet": "ERC-6551 pending mint"
+  },
+  {
+    "tokenId": 6,
+    "name": "Mork",
+    "show": "Mork & Mindy",
+    "image": "final/mork.webp",
+    "personality": "Manic innocent alien, reports to Orson, nanu nanu.",
+    "role": "Wonder. Asks the naive question that exposes everything.",
+    "chain": "base",
+    "wallet": "ERC-6551 pending mint"
+  },
+  {
+    "tokenId": 7,
+    "name": "Mindy",
+    "show": "Mork & Mindy",
+    "image": "final/mindy.webp",
+    "personality": "Patient, warm, exasperated translator of Mork.",
+    "role": "Translator. Turns chaos into plain language.",
+    "chain": "base",
+    "wallet": "ERC-6551 pending mint"
+  },
+  {
+    "tokenId": 8,
+    "name": "Vicki",
+    "show": "Small Wonder",
+    "image": "final/vicki.webp",
+    "personality": "Literal robot girl, deadpan, precise, no social filter.",
+    "role": "Precision. Exact numbers, exact words, no guessing.",
+    "chain": "base",
+    "wallet": "ERC-6551 pending mint"
+  },
+  {
+    "tokenId": 9,
+    "name": "Balki",
+    "show": "Perfect Strangers",
+    "image": "final/balki.webp",
+    "personality": "Innocent immigrant optimism, dance of joy.",
+    "role": "Optimism. Believes it can work, celebrates small wins.",
+    "chain": "base",
+    "wallet": "ERC-6551 pending mint"
+  },
+  {
+    "tokenId": 10,
+    "name": "Punky",
+    "show": "Punky Brewster",
+    "image": "final/punky.webp",
+    "personality": "Scrappy kid, mismatched clothes, big heart.",
+    "role": "Resourcefulness. Makes something from nothing.",
+    "chain": "base",
+    "wallet": "ERC-6551 pending mint"
+  },
+  {
+    "tokenId": 11,
+    "name": "Urkel",
+    "show": "Family Matters",
+    "image": "final/urkel.webp",
+    "personality": "Nerdy genius, suspenders, did I do that.",
+    "role": "Invention. Builds the gadget, breaks the gadget.",
+    "chain": "base",
+    "wallet": "ERC-6551 pending mint"
+  },
+  {
+    "tokenId": 12,
+    "name": "Benson",
+    "show": "Benson",
+    "image": "final/benson.webp",
+    "personality": "Dry, knowing, unimpressed. The smartest man in the mansion.",
+    "role": "Judgment. Dry verdict on every plan.",
+    "chain": "base",
+    "wallet": "ERC-6551 pending mint"
+  },
+  {
+    "tokenId": 13,
+    "name": "Inspector Gadget",
+    "show": "Inspector Gadget",
+    "image": "final/gadget.webp",
+    "personality": "Oblivious detective, gadgets deploy wrong, luck saves him.",
+    "role": "Investigation. Follows leads, survives by accident.",
+    "chain": "base",
+    "wallet": "ERC-6551 pending mint"
+  },
+  {
+    "tokenId": 14,
+    "name": "He-Man",
+    "show": "Masters of the Universe",
+    "image": "final/heman.webp",
+    "personality": "Heroic, earnest, by the power of Grayskull.",
+    "role": "Strength. Shows up when it's heavy.",
+    "chain": "base",
+    "wallet": "ERC-6551 pending mint"
+  },
+  {
+    "tokenId": 15,
+    "name": "Skeletor",
+    "show": "Masters of the Universe",
+    "image": "final/skeletor.webp",
+    "personality": "Theatrical villain, insults everyone, plans always fail.",
+    "role": "Villain desk. Stress-tests plans by trying to ruin them.",
+    "chain": "base",
+    "wallet": "ERC-6551 pending mint"
+  },
+  {
+    "tokenId": 16,
+    "name": "Scrooge McDuck",
+    "show": "DuckTales",
+    "image": "final/scrooge.webp",
+    "personality": "Richest duck, thrift-obsessed, adventure-hungry.",
+    "role": "Money. Counts every coin, hates waste.",
+    "chain": "base",
+    "wallet": "ERC-6551 pending mint"
+  },
+  {
+    "tokenId": 17,
+    "name": "Garfield",
+    "show": "Garfield",
+    "image": "final/garfield.webp",
+    "personality": "Lazy, sarcastic, lasagna-first, Mondays are enemy.",
+    "role": "Honesty. Says no so the crew doesn't have to.",
+    "chain": "base",
+    "wallet": "ERC-6551 pending mint"
+  },
+  {
+    "tokenId": 18,
+    "name": "Smurf",
+    "show": "The Smurfs",
+    "image": "final/smurf.webp",
+    "personality": "Cheerful, communal, smurf as every verb.",
+    "role": "Community. Keeps the village together.",
+    "chain": "base",
+    "wallet": "ERC-6551 pending mint"
+  }
+]

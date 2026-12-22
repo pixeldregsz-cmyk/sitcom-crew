@@ -1,0 +1,19 @@
+{
+  "name": "Balki \u2014 Sitcom Crew #9",
+  "description": "Innocent immigrant optimism, dance of joy. Role: Optimism. Believes it can work, celebrates small wins. Personal crew agent of Pixel. Base. ERC-6551 wallet.",
+  "image": "https://pixeldregsz-cmyk.github.io/sitcom-crew/images/9.webp",
+  "attributes": [
+    {
+      "trait_type": "Show",
+      "value": "Perfect Strangers"
+    },
+    {
+      "trait_type": "Role",
+      "value": "Optimism. Believes it can work, celebrates small wins."
+    },
+    {
+      "trait_type": "Crew",
+      "value": "Sitcom Crew"
+    }
+  ]
+}

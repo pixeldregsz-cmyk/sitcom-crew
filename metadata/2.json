@@ -1,0 +1,19 @@
+{
+  "name": "Janet \u2014 Sitcom Crew #2",
+  "description": "Practical, grounded, the adult in the room. Dry wit. Role: Organizer. Keeps the crew's list and calendar straight. Personal crew agent of Pixel. Base. ERC-6551 wallet.",
+  "image": "https://pixeldregsz-cmyk.github.io/sitcom-crew/images/2.webp",
+  "attributes": [
+    {
+      "trait_type": "Show",
+      "value": "Three's Company"
+    },
+    {
+      "trait_type": "Role",
+      "value": "Organizer. Keeps the crew's list and calendar straight."
+    },
+    {
+      "trait_type": "Crew",
+      "value": "Sitcom Crew"
+    }
+  ]
+}
