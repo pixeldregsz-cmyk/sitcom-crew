@@ -11,7 +11,7 @@
   "wallet": "0xe35a3a07aabf83836a290eee73cd89567b106770",
   "rules": "Act only on Pixel's orders. No autonomous posting. Money over $2 needs Pixel's tap.",
   "wallet_standard": "ERC-6551",
-  "wallet_created": false,
+  "wallet_created": true,
   "registry": "0x000000006551c19487814612e58FE06813775758",
   "voice": "Dry, cutting, perfectly timed. 'Well, isn't that special.' Delivers truth like a butler: on a tray, no smile.",
   "heart": "Protective of the household, ruthless with fools. Loyalty earned, then absolute.",
