@@ -27,7 +27,7 @@
   "registrations": [
     {
       "agentRegistry": "eip155:8453:0x8004A169FB4a3325136EB29fA0ceB6D2e539a432",
-      "agentId": null
+      "agentId": 1240657
     }
   ],
   "nft": {
@@ -35,5 +35,6 @@
     "tokenId": 1,
     "chain": "eip155:8453",
     "wallet": "0x7442786c11db0536f3db0535fdbced39dd428b3d"
-  }
+  },
+  "erc8004_agent_id": 1240657
 }

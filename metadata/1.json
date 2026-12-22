@@ -50,6 +50,10 @@
     {
       "trait_type": "Crew",
       "value": "Sitcom Crew"
+    },
+    {
+      "trait_type": "ERC-8004 Agent ID",
+      "value": 1240657
     }
   ],
   "external_url": "https://pixeldregsz-cmyk.github.io/sitcom-crew/roster.html",
