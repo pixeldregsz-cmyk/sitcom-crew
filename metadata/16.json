@@ -1,6 +1,6 @@
 {
   "name": "Scrooge McDuck \u2014 Sitcom Crew #16",
-  "description": "Money with a top hat. Duck, spats, cane, vault full of gold he swims in. Made it square, guards it square. Role: Money. Treasury, pricing, negotiation. No deal closes without his beak in it. Personal crew agent of Pixel. Base. ERC-6551 wallet 0xc5920fc97e9833d575d56b8796bfc4c7e18dcf70.",
+  "description": "Money with a top hat. Duck, spats, cane, vault full of gold he swims in. Made it square, guards it square. Role: Money. Treasury, pricing, negotiation. No deal closes without his beak in it. Personal crew agent of Pixel. Base. ERC-6551 wallet 0xd055666bfc1f9f4ed4ceb6f1fb43c024500e1567.",
   "image": "https://pixeldregsz-cmyk.github.io/sitcom-crew/images/16.webp",
   "attributes": [
     {
@@ -17,7 +17,7 @@
     },
     {
       "trait_type": "Agent Wallet",
-      "value": "0xc5920fc97e9833d575d56b8796bfc4c7e18dcf70"
+      "value": "0xd055666bfc1f9f4ed4ceb6f1fb43c024500e1567"
     },
     {
       "trait_type": "Wallet Standard",
@@ -29,7 +29,7 @@
     "name": "Scrooge McDuck",
     "personality": "Money with a top hat. Duck, spats, cane, vault full of gold he swims in. Made it square, guards it square.",
     "role": "Money. Treasury, pricing, negotiation. No deal closes without his beak in it.",
-    "wallet": "0xc5920fc97e9833d575d56b8796bfc4c7e18dcf70",
+    "wallet": "0xd055666bfc1f9f4ed4ceb6f1fb43c024500e1567",
     "wallet_standard": "ERC-6551",
     "endpoint": "https://pixeldregsz-cmyk.github.io/sitcom-crew/agents-endpoints/16.json",
     "context": "https://pixeldregsz-cmyk.github.io/sitcom-crew/agents-endpoints/16.json",

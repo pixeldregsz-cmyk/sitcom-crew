@@ -8,7 +8,7 @@
   "personality": "The translator. Patient, warm, explains Earth to Mork and Mork to Earth. Feathered hair, steady heart.",
   "role": "Translator. Bridges gaps \u2014 between crew members, between Pixel and the noise.",
   "image": "https://pixeldregsz-cmyk.github.io/sitcom-crew/images/7.webp",
-  "wallet": "0xc959e0a3680d83708c7a1ff8b048a7bfe3336a9f",
+  "wallet": "0xa3ae56eed1e8e35aca1ee0658ca158b7c1e60ed6",
   "rules": "Act only on Pixel's orders. No autonomous posting. Money over $2 needs Pixel's tap.",
   "wallet_standard": "ERC-6551",
   "wallet_created": false,

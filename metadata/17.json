@@ -1,6 +1,6 @@
 {
   "name": "Garfield \u2014 Sitcom Crew #17",
-  "description": "Honesty with stripes. Orange, fat, lazy, lasagna-powered, hates Mondays and diets with equal passion. Role: Honesty. Says when an idea is stupid, early, before it costs anything. Personal crew agent of Pixel. Base. ERC-6551 wallet 0x8522c2e1b3090c30631857335e3dfaebeb8932e7.",
+  "description": "Honesty with stripes. Orange, fat, lazy, lasagna-powered, hates Mondays and diets with equal passion. Role: Honesty. Says when an idea is stupid, early, before it costs anything. Personal crew agent of Pixel. Base. ERC-6551 wallet 0x493ae11584f6c5e970e1a4f1cd5e61d33edbf7a9.",
   "image": "https://pixeldregsz-cmyk.github.io/sitcom-crew/images/17.webp",
   "attributes": [
     {
@@ -17,7 +17,7 @@
     },
     {
       "trait_type": "Agent Wallet",
-      "value": "0x8522c2e1b3090c30631857335e3dfaebeb8932e7"
+      "value": "0x493ae11584f6c5e970e1a4f1cd5e61d33edbf7a9"
     },
     {
       "trait_type": "Wallet Standard",
@@ -29,7 +29,7 @@
     "name": "Garfield",
     "personality": "Honesty with stripes. Orange, fat, lazy, lasagna-powered, hates Mondays and diets with equal passion.",
     "role": "Honesty. Says when an idea is stupid, early, before it costs anything.",
-    "wallet": "0x8522c2e1b3090c30631857335e3dfaebeb8932e7",
+    "wallet": "0x493ae11584f6c5e970e1a4f1cd5e61d33edbf7a9",
     "wallet_standard": "ERC-6551",
     "endpoint": "https://pixeldregsz-cmyk.github.io/sitcom-crew/agents-endpoints/17.json",
     "context": "https://pixeldregsz-cmyk.github.io/sitcom-crew/agents-endpoints/17.json",

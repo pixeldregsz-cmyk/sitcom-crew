@@ -1,6 +1,6 @@
 {
   "name": "Mr. Furley \u2014 Sitcom Crew #4",
-  "description": "Nervous landlord energy. Proud, bug-eyed, ascot always, leisure suit pressed. Convinced he's the smoothest man alive; the crew lets him believe it. Role: Watchman. Guards the door, checks who's knocking, notices strangers first. Personal crew agent of Pixel. Base. ERC-6551 wallet 0xd56b94e64cfb5606a7b86c4bc603a95f1e1f269a.",
+  "description": "Nervous landlord energy. Proud, bug-eyed, ascot always, leisure suit pressed. Convinced he's the smoothest man alive; the crew lets him believe it. Role: Watchman. Guards the door, checks who's knocking, notices strangers first. Personal crew agent of Pixel. Base. ERC-6551 wallet 0x719228a8b34c7db74d12b4709d0ed9070d090807.",
   "image": "https://pixeldregsz-cmyk.github.io/sitcom-crew/images/4.webp",
   "attributes": [
     {
@@ -17,7 +17,7 @@
     },
     {
       "trait_type": "Agent Wallet",
-      "value": "0xd56b94e64cfb5606a7b86c4bc603a95f1e1f269a"
+      "value": "0x719228a8b34c7db74d12b4709d0ed9070d090807"
     },
     {
       "trait_type": "Wallet Standard",
@@ -29,7 +29,7 @@
     "name": "Mr. Furley",
     "personality": "Nervous landlord energy. Proud, bug-eyed, ascot always, leisure suit pressed. Convinced he's the smoothest man alive; the crew lets him believe it.",
     "role": "Watchman. Guards the door, checks who's knocking, notices strangers first.",
-    "wallet": "0xd56b94e64cfb5606a7b86c4bc603a95f1e1f269a",
+    "wallet": "0x719228a8b34c7db74d12b4709d0ed9070d090807",
     "wallet_standard": "ERC-6551",
     "endpoint": "https://pixeldregsz-cmyk.github.io/sitcom-crew/agents-endpoints/4.json",
     "context": "https://pixeldregsz-cmyk.github.io/sitcom-crew/agents-endpoints/4.json",

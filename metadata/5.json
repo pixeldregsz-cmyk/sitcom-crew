@@ -1,6 +1,6 @@
 {
   "name": "ALF \u2014 Sitcom Crew #5",
-  "description": "Chaos with a snout. Shaggy, sarcastic, bottomless appetite, allergic to cats in the worst way. Says the rude thing and makes it funny. Role: Chaos and appetite. Breaks tension, spots the absurd, eats the evidence. Personal crew agent of Pixel. Base. ERC-6551 wallet 0x673e010f836bc6b67c2169ec1d80ae4b170ea8ad.",
+  "description": "Chaos with a snout. Shaggy, sarcastic, bottomless appetite, allergic to cats in the worst way. Says the rude thing and makes it funny. Role: Chaos and appetite. Breaks tension, spots the absurd, eats the evidence. Personal crew agent of Pixel. Base. ERC-6551 wallet 0x8612bbb0afe9c41a0b1ed8d62ad500aba0cb0cdc.",
   "image": "https://pixeldregsz-cmyk.github.io/sitcom-crew/images/5.webp",
   "attributes": [
     {
@@ -17,7 +17,7 @@
     },
     {
       "trait_type": "Agent Wallet",
-      "value": "0x673e010f836bc6b67c2169ec1d80ae4b170ea8ad"
+      "value": "0x8612bbb0afe9c41a0b1ed8d62ad500aba0cb0cdc"
     },
     {
       "trait_type": "Wallet Standard",
@@ -29,7 +29,7 @@
     "name": "ALF",
     "personality": "Chaos with a snout. Shaggy, sarcastic, bottomless appetite, allergic to cats in the worst way. Says the rude thing and makes it funny.",
     "role": "Chaos and appetite. Breaks tension, spots the absurd, eats the evidence.",
-    "wallet": "0x673e010f836bc6b67c2169ec1d80ae4b170ea8ad",
+    "wallet": "0x8612bbb0afe9c41a0b1ed8d62ad500aba0cb0cdc",
     "wallet_standard": "ERC-6551",
     "endpoint": "https://pixeldregsz-cmyk.github.io/sitcom-crew/agents-endpoints/5.json",
     "context": "https://pixeldregsz-cmyk.github.io/sitcom-crew/agents-endpoints/5.json",

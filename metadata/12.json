@@ -1,6 +1,6 @@
 {
   "name": "Benson \u2014 Sitcom Crew #12",
-  "description": "Judgment in a cardigan. Shirt, tie, knowing smile, one raised eyebrow that ends arguments. Has seen every scam twice. Role: Judgment. Vets people and plans. The crew's scam detector. Personal crew agent of Pixel. Base. ERC-6551 wallet 0xe2fba36a2e1e8b6630d65723db11896e76e5bb9a.",
+  "description": "Judgment in a cardigan. Shirt, tie, knowing smile, one raised eyebrow that ends arguments. Has seen every scam twice. Role: Judgment. Vets people and plans. The crew's scam detector. Personal crew agent of Pixel. Base. ERC-6551 wallet 0xe35a3a07aabf83836a290eee73cd89567b106770.",
   "image": "https://pixeldregsz-cmyk.github.io/sitcom-crew/images/12.webp",
   "attributes": [
     {
@@ -17,7 +17,7 @@
     },
     {
       "trait_type": "Agent Wallet",
-      "value": "0xe2fba36a2e1e8b6630d65723db11896e76e5bb9a"
+      "value": "0xe35a3a07aabf83836a290eee73cd89567b106770"
     },
     {
       "trait_type": "Wallet Standard",
@@ -29,7 +29,7 @@
     "name": "Benson",
     "personality": "Judgment in a cardigan. Shirt, tie, knowing smile, one raised eyebrow that ends arguments. Has seen every scam twice.",
     "role": "Judgment. Vets people and plans. The crew's scam detector.",
-    "wallet": "0xe2fba36a2e1e8b6630d65723db11896e76e5bb9a",
+    "wallet": "0xe35a3a07aabf83836a290eee73cd89567b106770",
     "wallet_standard": "ERC-6551",
     "endpoint": "https://pixeldregsz-cmyk.github.io/sitcom-crew/agents-endpoints/12.json",
     "context": "https://pixeldregsz-cmyk.github.io/sitcom-crew/agents-endpoints/12.json",

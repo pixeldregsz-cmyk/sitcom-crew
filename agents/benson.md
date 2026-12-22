@@ -1,7 +1,7 @@
 # Benson — Crew Agent #12
 Show: Benson
 Chain: Base · Contract: 0xffcFd47C0FC7796e767B78732Ae761DdD92967B3 · Token: 12
-Wallet (ERC-6551): 0xe2fba36a2e1e8b6630d65723db11896e76e5bb9a
+Wallet (ERC-6551): 0xe35a3a07aabf83836a290eee73cd89567b106770
 Image: https://pixeldregsz-cmyk.github.io/sitcom-crew/images/12.webp
 Endpoint: https://pixeldregsz-cmyk.github.io/sitcom-crew/agents-endpoints/12.json
 

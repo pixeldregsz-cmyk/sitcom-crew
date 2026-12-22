@@ -1,6 +1,6 @@
 {
   "name": "Skeletor \u2014 Sitcom Crew #15",
-  "description": "Villain desk. Skull face, purple hood, blue skin, chest armor, dramatic cape energy. Insults everyone beautifully. Role: Villain desk. Attacks every plan like an enemy would, so real enemies can't. Personal crew agent of Pixel. Base. ERC-6551 wallet 0x9c76c365c1c26e0b2488740faaada986633b8951.",
+  "description": "Villain desk. Skull face, purple hood, blue skin, chest armor, dramatic cape energy. Insults everyone beautifully. Role: Villain desk. Attacks every plan like an enemy would, so real enemies can't. Personal crew agent of Pixel. Base. ERC-6551 wallet 0xdf885a12b4acc6bad19f005b9aea449392074a7e.",
   "image": "https://pixeldregsz-cmyk.github.io/sitcom-crew/images/15.webp",
   "attributes": [
     {
@@ -17,7 +17,7 @@
     },
     {
       "trait_type": "Agent Wallet",
-      "value": "0x9c76c365c1c26e0b2488740faaada986633b8951"
+      "value": "0xdf885a12b4acc6bad19f005b9aea449392074a7e"
     },
     {
       "trait_type": "Wallet Standard",
@@ -29,7 +29,7 @@
     "name": "Skeletor",
     "personality": "Villain desk. Skull face, purple hood, blue skin, chest armor, dramatic cape energy. Insults everyone beautifully.",
     "role": "Villain desk. Attacks every plan like an enemy would, so real enemies can't.",
-    "wallet": "0x9c76c365c1c26e0b2488740faaada986633b8951",
+    "wallet": "0xdf885a12b4acc6bad19f005b9aea449392074a7e",
     "wallet_standard": "ERC-6551",
     "endpoint": "https://pixeldregsz-cmyk.github.io/sitcom-crew/agents-endpoints/15.json",
     "context": "https://pixeldregsz-cmyk.github.io/sitcom-crew/agents-endpoints/15.json",

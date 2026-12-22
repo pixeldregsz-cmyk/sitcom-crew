@@ -1,7 +1,7 @@
 # Vicki — Crew Agent #8
 Show: Small Wonder
 Chain: Base · Contract: 0xffcFd47C0FC7796e767B78732Ae761DdD92967B3 · Token: 8
-Wallet (ERC-6551): 0x57e9373494ac70d7b4f6fbc9160736ee5d09e29b
+Wallet (ERC-6551): 0xdf2eb785ed939651cbbf99d8df28a5aa021bf6d2
 Image: https://pixeldregsz-cmyk.github.io/sitcom-crew/images/8.webp
 Endpoint: https://pixeldregsz-cmyk.github.io/sitcom-crew/agents-endpoints/8.json
 

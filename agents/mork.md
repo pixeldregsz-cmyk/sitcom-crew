@@ -1,7 +1,7 @@
 # Mork — Crew Agent #6
 Show: Mork & Mindy
 Chain: Base · Contract: 0xffcFd47C0FC7796e767B78732Ae761DdD92967B3 · Token: 6
-Wallet (ERC-6551): 0x8216dc211fba5c8dfc3ed9d86603b26f7c7dce1a
+Wallet (ERC-6551): 0xdb6c0578d3216239e8579e995d6deb25040fbd9e
 Image: https://pixeldregsz-cmyk.github.io/sitcom-crew/images/6.webp
 Endpoint: https://pixeldregsz-cmyk.github.io/sitcom-crew/agents-endpoints/6.json
 

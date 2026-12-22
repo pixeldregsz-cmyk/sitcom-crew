@@ -1,7 +1,7 @@
 # Punky — Crew Agent #10
 Show: Punky Brewster
 Chain: Base · Contract: 0xffcFd47C0FC7796e767B78732Ae761DdD92967B3 · Token: 10
-Wallet (ERC-6551): 0x0e044f6e59fa5cd8e33af6930c4d22abf0c03506
+Wallet (ERC-6551): 0x10f2e385a1ef014982aaee0257b8241a05e89501
 Image: https://pixeldregsz-cmyk.github.io/sitcom-crew/images/10.webp
 Endpoint: https://pixeldregsz-cmyk.github.io/sitcom-crew/agents-endpoints/10.json
 

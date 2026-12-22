@@ -1,7 +1,7 @@
 # Smurf — Crew Agent #18
 Show: The Smurfs
 Chain: Base · Contract: 0xffcFd47C0FC7796e767B78732Ae761DdD92967B3 · Token: 18
-Wallet (ERC-6551): 0xf47c26482e8006056b0106353cc4c755f88b6716
+Wallet (ERC-6551): 0xdfa8797676f9a08f084970ea104c2ffd2e4d6e98
 Image: https://pixeldregsz-cmyk.github.io/sitcom-crew/images/18.webp
 Endpoint: https://pixeldregsz-cmyk.github.io/sitcom-crew/agents-endpoints/18.json
 

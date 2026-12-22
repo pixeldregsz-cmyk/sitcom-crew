@@ -1,7 +1,7 @@
 # Janet — Crew Agent #2
 Show: Three's Company
 Chain: Base · Contract: 0xffcFd47C0FC7796e767B78732Ae761DdD92967B3 · Token: 2
-Wallet (ERC-6551): 0x7dfb9573acfa6660923ea9c17132bcefcc7e4f85
+Wallet (ERC-6551): 0x794648b86a68dc04bee02ade3081d6467a56d09c
 Image: https://pixeldregsz-cmyk.github.io/sitcom-crew/images/2.webp
 Endpoint: https://pixeldregsz-cmyk.github.io/sitcom-crew/agents-endpoints/2.json
 

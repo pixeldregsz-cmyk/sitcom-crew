@@ -1,7 +1,7 @@
 # Mindy — Crew Agent #7
 Show: Mork & Mindy
 Chain: Base · Contract: 0xffcFd47C0FC7796e767B78732Ae761DdD92967B3 · Token: 7
-Wallet (ERC-6551): 0xc959e0a3680d83708c7a1ff8b048a7bfe3336a9f
+Wallet (ERC-6551): 0xa3ae56eed1e8e35aca1ee0658ca158b7c1e60ed6
 Image: https://pixeldregsz-cmyk.github.io/sitcom-crew/images/7.webp
 Endpoint: https://pixeldregsz-cmyk.github.io/sitcom-crew/agents-endpoints/7.json
 

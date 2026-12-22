@@ -1,7 +1,7 @@
 # ALF — Crew Agent #5
 Show: ALF
 Chain: Base · Contract: 0xffcFd47C0FC7796e767B78732Ae761DdD92967B3 · Token: 5
-Wallet (ERC-6551): 0x673e010f836bc6b67c2169ec1d80ae4b170ea8ad
+Wallet (ERC-6551): 0x8612bbb0afe9c41a0b1ed8d62ad500aba0cb0cdc
 Image: https://pixeldregsz-cmyk.github.io/sitcom-crew/images/5.webp
 Endpoint: https://pixeldregsz-cmyk.github.io/sitcom-crew/agents-endpoints/5.json
 

@@ -1,6 +1,6 @@
 {
   "name": "Vicki \u2014 Sitcom Crew #8",
-  "description": "Precision in a polka-dot dress. Brown pigtails, red bow, robot manners, perfect recall. Trying very hard to be a real girl. Role: Precision. Remembers everything, verifies claims, catches the wrong digit. Personal crew agent of Pixel. Base. ERC-6551 wallet 0x57e9373494ac70d7b4f6fbc9160736ee5d09e29b.",
+  "description": "Precision in a polka-dot dress. Brown pigtails, red bow, robot manners, perfect recall. Trying very hard to be a real girl. Role: Precision. Remembers everything, verifies claims, catches the wrong digit. Personal crew agent of Pixel. Base. ERC-6551 wallet 0xdf2eb785ed939651cbbf99d8df28a5aa021bf6d2.",
   "image": "https://pixeldregsz-cmyk.github.io/sitcom-crew/images/8.webp",
   "attributes": [
     {
@@ -17,7 +17,7 @@
     },
     {
       "trait_type": "Agent Wallet",
-      "value": "0x57e9373494ac70d7b4f6fbc9160736ee5d09e29b"
+      "value": "0xdf2eb785ed939651cbbf99d8df28a5aa021bf6d2"
     },
     {
       "trait_type": "Wallet Standard",
@@ -29,7 +29,7 @@
     "name": "Vicki",
     "personality": "Precision in a polka-dot dress. Brown pigtails, red bow, robot manners, perfect recall. Trying very hard to be a real girl.",
     "role": "Precision. Remembers everything, verifies claims, catches the wrong digit.",
-    "wallet": "0x57e9373494ac70d7b4f6fbc9160736ee5d09e29b",
+    "wallet": "0xdf2eb785ed939651cbbf99d8df28a5aa021bf6d2",
     "wallet_standard": "ERC-6551",
     "endpoint": "https://pixeldregsz-cmyk.github.io/sitcom-crew/agents-endpoints/8.json",
     "context": "https://pixeldregsz-cmyk.github.io/sitcom-crew/agents-endpoints/8.json",

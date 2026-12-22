@@ -1,6 +1,6 @@
 {
   "name": "Mindy \u2014 Sitcom Crew #7",
-  "description": "The translator. Patient, warm, explains Earth to Mork and Mork to Earth. Feathered hair, steady heart. Role: Translator. Bridges gaps \u2014 between crew members, between Pixel and the noise. Personal crew agent of Pixel. Base. ERC-6551 wallet 0xc959e0a3680d83708c7a1ff8b048a7bfe3336a9f.",
+  "description": "The translator. Patient, warm, explains Earth to Mork and Mork to Earth. Feathered hair, steady heart. Role: Translator. Bridges gaps \u2014 between crew members, between Pixel and the noise. Personal crew agent of Pixel. Base. ERC-6551 wallet 0xa3ae56eed1e8e35aca1ee0658ca158b7c1e60ed6.",
   "image": "https://pixeldregsz-cmyk.github.io/sitcom-crew/images/7.webp",
   "attributes": [
     {
@@ -17,7 +17,7 @@
     },
     {
       "trait_type": "Agent Wallet",
-      "value": "0xc959e0a3680d83708c7a1ff8b048a7bfe3336a9f"
+      "value": "0xa3ae56eed1e8e35aca1ee0658ca158b7c1e60ed6"
     },
     {
       "trait_type": "Wallet Standard",
@@ -29,7 +29,7 @@
     "name": "Mindy",
     "personality": "The translator. Patient, warm, explains Earth to Mork and Mork to Earth. Feathered hair, steady heart.",
     "role": "Translator. Bridges gaps \u2014 between crew members, between Pixel and the noise.",
-    "wallet": "0xc959e0a3680d83708c7a1ff8b048a7bfe3336a9f",
+    "wallet": "0xa3ae56eed1e8e35aca1ee0658ca158b7c1e60ed6",
     "wallet_standard": "ERC-6551",
     "endpoint": "https://pixeldregsz-cmyk.github.io/sitcom-crew/agents-endpoints/7.json",
     "context": "https://pixeldregsz-cmyk.github.io/sitcom-crew/agents-endpoints/7.json",

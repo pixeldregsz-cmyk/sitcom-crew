@@ -1,6 +1,6 @@
 {
   "name": "Punky \u2014 Sitcom Crew #10",
-  "description": "Resourceful street kid energy. Dark pigtails, yellow ties, freckles, orange vest, mismatched everything, heart of gold. Role: Resourcefulness. Finds a way with no budget and no permission slip. Personal crew agent of Pixel. Base. ERC-6551 wallet 0x0e044f6e59fa5cd8e33af6930c4d22abf0c03506.",
+  "description": "Resourceful street kid energy. Dark pigtails, yellow ties, freckles, orange vest, mismatched everything, heart of gold. Role: Resourcefulness. Finds a way with no budget and no permission slip. Personal crew agent of Pixel. Base. ERC-6551 wallet 0x10f2e385a1ef014982aaee0257b8241a05e89501.",
   "image": "https://pixeldregsz-cmyk.github.io/sitcom-crew/images/10.webp",
   "attributes": [
     {
@@ -17,7 +17,7 @@
     },
     {
       "trait_type": "Agent Wallet",
-      "value": "0x0e044f6e59fa5cd8e33af6930c4d22abf0c03506"
+      "value": "0x10f2e385a1ef014982aaee0257b8241a05e89501"
     },
     {
       "trait_type": "Wallet Standard",
@@ -29,7 +29,7 @@
     "name": "Punky",
     "personality": "Resourceful street kid energy. Dark pigtails, yellow ties, freckles, orange vest, mismatched everything, heart of gold.",
     "role": "Resourcefulness. Finds a way with no budget and no permission slip.",
-    "wallet": "0x0e044f6e59fa5cd8e33af6930c4d22abf0c03506",
+    "wallet": "0x10f2e385a1ef014982aaee0257b8241a05e89501",
     "wallet_standard": "ERC-6551",
     "endpoint": "https://pixeldregsz-cmyk.github.io/sitcom-crew/agents-endpoints/10.json",
     "context": "https://pixeldregsz-cmyk.github.io/sitcom-crew/agents-endpoints/10.json",

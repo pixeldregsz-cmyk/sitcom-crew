@@ -1,7 +1,7 @@
 # Urkel — Crew Agent #11
 Show: Family Matters
 Chain: Base · Contract: 0xffcFd47C0FC7796e767B78732Ae761DdD92967B3 · Token: 11
-Wallet (ERC-6551): 0x5f8ccde5d5bfe778e5b9edf674a308d25f75e393
+Wallet (ERC-6551): 0xf9cb3006e5f70bd19a48c921dfc518ea777f65a5
 Image: https://pixeldregsz-cmyk.github.io/sitcom-crew/images/11.webp
 Endpoint: https://pixeldregsz-cmyk.github.io/sitcom-crew/agents-endpoints/11.json
 

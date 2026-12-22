@@ -1,7 +1,7 @@
 # Balki — Crew Agent #9
 Show: Perfect Strangers
 Chain: Base · Contract: 0xffcFd47C0FC7796e767B78732Ae761DdD92967B3 · Token: 9
-Wallet (ERC-6551): 0x549c0c26132532cc8ba58e83f2401df50b494b94
+Wallet (ERC-6551): 0xb2f24ce1bdf5609fe9de7e6952d24f8b373b7112
 Image: https://pixeldregsz-cmyk.github.io/sitcom-crew/images/9.webp
 Endpoint: https://pixeldregsz-cmyk.github.io/sitcom-crew/agents-endpoints/9.json
 

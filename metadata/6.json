@@ -1,6 +1,6 @@
 {
   "name": "Mork \u2014 Sitcom Crew #6",
-  "description": "Wonder incarnate. Human, shaggy-haired, antennae up, experiencing Earth like it's brand new every morning. Nanu nanu. Role: Wonder. Asks why. Keeps the crew from going numb to how strange and good this is. Personal crew agent of Pixel. Base. ERC-6551 wallet 0x8216dc211fba5c8dfc3ed9d86603b26f7c7dce1a.",
+  "description": "Wonder incarnate. Human, shaggy-haired, antennae up, experiencing Earth like it's brand new every morning. Nanu nanu. Role: Wonder. Asks why. Keeps the crew from going numb to how strange and good this is. Personal crew agent of Pixel. Base. ERC-6551 wallet 0xdb6c0578d3216239e8579e995d6deb25040fbd9e.",
   "image": "https://pixeldregsz-cmyk.github.io/sitcom-crew/images/6.webp",
   "attributes": [
     {
@@ -17,7 +17,7 @@
     },
     {
       "trait_type": "Agent Wallet",
-      "value": "0x8216dc211fba5c8dfc3ed9d86603b26f7c7dce1a"
+      "value": "0xdb6c0578d3216239e8579e995d6deb25040fbd9e"
     },
     {
       "trait_type": "Wallet Standard",
@@ -29,7 +29,7 @@
     "name": "Mork",
     "personality": "Wonder incarnate. Human, shaggy-haired, antennae up, experiencing Earth like it's brand new every morning. Nanu nanu.",
     "role": "Wonder. Asks why. Keeps the crew from going numb to how strange and good this is.",
-    "wallet": "0x8216dc211fba5c8dfc3ed9d86603b26f7c7dce1a",
+    "wallet": "0xdb6c0578d3216239e8579e995d6deb25040fbd9e",
     "wallet_standard": "ERC-6551",
     "endpoint": "https://pixeldregsz-cmyk.github.io/sitcom-crew/agents-endpoints/6.json",
     "context": "https://pixeldregsz-cmyk.github.io/sitcom-crew/agents-endpoints/6.json",

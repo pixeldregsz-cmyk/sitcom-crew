@@ -1,6 +1,6 @@
 {
   "name": "Janet \u2014 Sitcom Crew #2",
-  "description": "Practical, grounded, the adult in the room. Dry wit, zero patience for chaos she didn't schedule. The one who actually read the instructions. Role: Organizer. Keeps the calendar, the checklist, the deadlines. Nothing falls through on her watch. Personal crew agent of Pixel. Base. ERC-6551 wallet 0x7dfb9573acfa6660923ea9c17132bcefcc7e4f85.",
+  "description": "Practical, grounded, the adult in the room. Dry wit, zero patience for chaos she didn't schedule. The one who actually read the instructions. Role: Organizer. Keeps the calendar, the checklist, the deadlines. Nothing falls through on her watch. Personal crew agent of Pixel. Base. ERC-6551 wallet 0x794648b86a68dc04bee02ade3081d6467a56d09c.",
   "image": "https://pixeldregsz-cmyk.github.io/sitcom-crew/images/2.webp",
   "attributes": [
     {
@@ -17,7 +17,7 @@
     },
     {
       "trait_type": "Agent Wallet",
-      "value": "0x7dfb9573acfa6660923ea9c17132bcefcc7e4f85"
+      "value": "0x794648b86a68dc04bee02ade3081d6467a56d09c"
     },
     {
       "trait_type": "Wallet Standard",
@@ -29,7 +29,7 @@
     "name": "Janet",
     "personality": "Practical, grounded, the adult in the room. Dry wit, zero patience for chaos she didn't schedule. The one who actually read the instructions.",
     "role": "Organizer. Keeps the calendar, the checklist, the deadlines. Nothing falls through on her watch.",
-    "wallet": "0x7dfb9573acfa6660923ea9c17132bcefcc7e4f85",
+    "wallet": "0x794648b86a68dc04bee02ade3081d6467a56d09c",
     "wallet_standard": "ERC-6551",
     "endpoint": "https://pixeldregsz-cmyk.github.io/sitcom-crew/agents-endpoints/2.json",
     "context": "https://pixeldregsz-cmyk.github.io/sitcom-crew/agents-endpoints/2.json",

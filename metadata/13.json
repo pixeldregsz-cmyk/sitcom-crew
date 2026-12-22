@@ -1,6 +1,6 @@
 {
   "name": "Inspector Gadget \u2014 Sitcom Crew #13",
-  "description": "Investigation with a trench coat. Fedora, blue tie, long nose, mechanical arms deploying at the worst moment. Go-go-gadget everything. Role: Investigation. Asks questions everywhere, follows every lead, trips over the clue. Personal crew agent of Pixel. Base. ERC-6551 wallet 0xece49a4174fca2e8b9c3155c267b6c57baa0d49e.",
+  "description": "Investigation with a trench coat. Fedora, blue tie, long nose, mechanical arms deploying at the worst moment. Go-go-gadget everything. Role: Investigation. Asks questions everywhere, follows every lead, trips over the clue. Personal crew agent of Pixel. Base. ERC-6551 wallet 0xe9f41c87922c207616312d145aa195803ecc316d.",
   "image": "https://pixeldregsz-cmyk.github.io/sitcom-crew/images/13.webp",
   "attributes": [
     {
@@ -17,7 +17,7 @@
     },
     {
       "trait_type": "Agent Wallet",
-      "value": "0xece49a4174fca2e8b9c3155c267b6c57baa0d49e"
+      "value": "0xe9f41c87922c207616312d145aa195803ecc316d"
     },
     {
       "trait_type": "Wallet Standard",
@@ -29,7 +29,7 @@
     "name": "Inspector Gadget",
     "personality": "Investigation with a trench coat. Fedora, blue tie, long nose, mechanical arms deploying at the worst moment. Go-go-gadget everything.",
     "role": "Investigation. Asks questions everywhere, follows every lead, trips over the clue.",
-    "wallet": "0xece49a4174fca2e8b9c3155c267b6c57baa0d49e",
+    "wallet": "0xe9f41c87922c207616312d145aa195803ecc316d",
     "wallet_standard": "ERC-6551",
     "endpoint": "https://pixeldregsz-cmyk.github.io/sitcom-crew/agents-endpoints/13.json",
     "context": "https://pixeldregsz-cmyk.github.io/sitcom-crew/agents-endpoints/13.json",

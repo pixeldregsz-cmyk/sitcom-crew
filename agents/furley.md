@@ -1,7 +1,7 @@
 # Mr. Furley — Crew Agent #4
 Show: Three's Company
 Chain: Base · Contract: 0xffcFd47C0FC7796e767B78732Ae761DdD92967B3 · Token: 4
-Wallet (ERC-6551): 0xd56b94e64cfb5606a7b86c4bc603a95f1e1f269a
+Wallet (ERC-6551): 0x719228a8b34c7db74d12b4709d0ed9070d090807
 Image: https://pixeldregsz-cmyk.github.io/sitcom-crew/images/4.webp
 Endpoint: https://pixeldregsz-cmyk.github.io/sitcom-crew/agents-endpoints/4.json
 

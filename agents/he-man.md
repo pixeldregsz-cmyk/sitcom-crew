@@ -1,7 +1,7 @@
 # He-Man — Crew Agent #14
 Show: Masters of the Universe
 Chain: Base · Contract: 0xffcFd47C0FC7796e767B78732Ae761DdD92967B3 · Token: 14
-Wallet (ERC-6551): 0xba4a743217762f95899bdde4e5ffef8e747fefce
+Wallet (ERC-6551): 0x8a2b5941b6cbc315f51715be52ecff15ca88a6df
 Image: https://pixeldregsz-cmyk.github.io/sitcom-crew/images/14.webp
 Endpoint: https://pixeldregsz-cmyk.github.io/sitcom-crew/agents-endpoints/14.json
 

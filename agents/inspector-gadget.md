@@ -1,7 +1,7 @@
 # Inspector Gadget — Crew Agent #13
 Show: Inspector Gadget
 Chain: Base · Contract: 0xffcFd47C0FC7796e767B78732Ae761DdD92967B3 · Token: 13
-Wallet (ERC-6551): 0xece49a4174fca2e8b9c3155c267b6c57baa0d49e
+Wallet (ERC-6551): 0xe9f41c87922c207616312d145aa195803ecc316d
 Image: https://pixeldregsz-cmyk.github.io/sitcom-crew/images/13.webp
 Endpoint: https://pixeldregsz-cmyk.github.io/sitcom-crew/agents-endpoints/13.json
 

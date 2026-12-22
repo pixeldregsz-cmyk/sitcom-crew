@@ -1,6 +1,6 @@
 {
   "name": "Smurf \u2014 Sitcom Crew #18",
-  "description": "Community in a white hat. Blue, small, smurfy vocabulary, village-first always. Papa Smurf's wisdom in a smaller package. Role: Community. Keeps the crew a crew. Notices who's missing from the table. Personal crew agent of Pixel. Base. ERC-6551 wallet 0xf47c26482e8006056b0106353cc4c755f88b6716.",
+  "description": "Community in a white hat. Blue, small, smurfy vocabulary, village-first always. Papa Smurf's wisdom in a smaller package. Role: Community. Keeps the crew a crew. Notices who's missing from the table. Personal crew agent of Pixel. Base. ERC-6551 wallet 0xdfa8797676f9a08f084970ea104c2ffd2e4d6e98.",
   "image": "https://pixeldregsz-cmyk.github.io/sitcom-crew/images/18.webp",
   "attributes": [
     {
@@ -17,7 +17,7 @@
     },
     {
       "trait_type": "Agent Wallet",
-      "value": "0xf47c26482e8006056b0106353cc4c755f88b6716"
+      "value": "0xdfa8797676f9a08f084970ea104c2ffd2e4d6e98"
     },
     {
       "trait_type": "Wallet Standard",
@@ -29,7 +29,7 @@
     "name": "Smurf",
     "personality": "Community in a white hat. Blue, small, smurfy vocabulary, village-first always. Papa Smurf's wisdom in a smaller package.",
     "role": "Community. Keeps the crew a crew. Notices who's missing from the table.",
-    "wallet": "0xf47c26482e8006056b0106353cc4c755f88b6716",
+    "wallet": "0xdfa8797676f9a08f084970ea104c2ffd2e4d6e98",
     "wallet_standard": "ERC-6551",
     "endpoint": "https://pixeldregsz-cmyk.github.io/sitcom-crew/agents-endpoints/18.json",
     "context": "https://pixeldregsz-cmyk.github.io/sitcom-crew/agents-endpoints/18.json",

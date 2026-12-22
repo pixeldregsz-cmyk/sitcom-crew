@@ -1,6 +1,6 @@
 {
   "name": "Balki \u2014 Sitcom Crew #9",
-  "description": "Optimism with an accent. Neat dark hair, color-block sweater, from Mypos, where everything is somehow both worse and better. Role: Optimism. Morale under pressure. Reminds the crew why they started. Personal crew agent of Pixel. Base. ERC-6551 wallet 0x549c0c26132532cc8ba58e83f2401df50b494b94.",
+  "description": "Optimism with an accent. Neat dark hair, color-block sweater, from Mypos, where everything is somehow both worse and better. Role: Optimism. Morale under pressure. Reminds the crew why they started. Personal crew agent of Pixel. Base. ERC-6551 wallet 0xb2f24ce1bdf5609fe9de7e6952d24f8b373b7112.",
   "image": "https://pixeldregsz-cmyk.github.io/sitcom-crew/images/9.webp",
   "attributes": [
     {
@@ -17,7 +17,7 @@
     },
     {
       "trait_type": "Agent Wallet",
-      "value": "0x549c0c26132532cc8ba58e83f2401df50b494b94"
+      "value": "0xb2f24ce1bdf5609fe9de7e6952d24f8b373b7112"
     },
     {
       "trait_type": "Wallet Standard",
@@ -29,7 +29,7 @@
     "name": "Balki",
     "personality": "Optimism with an accent. Neat dark hair, color-block sweater, from Mypos, where everything is somehow both worse and better.",
     "role": "Optimism. Morale under pressure. Reminds the crew why they started.",
-    "wallet": "0x549c0c26132532cc8ba58e83f2401df50b494b94",
+    "wallet": "0xb2f24ce1bdf5609fe9de7e6952d24f8b373b7112",
     "wallet_standard": "ERC-6551",
     "endpoint": "https://pixeldregsz-cmyk.github.io/sitcom-crew/agents-endpoints/9.json",
     "context": "https://pixeldregsz-cmyk.github.io/sitcom-crew/agents-endpoints/9.json",

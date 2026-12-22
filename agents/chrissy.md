@@ -1,7 +1,7 @@
 # Chrissy — Crew Agent #1
 Show: Three's Company
 Chain: Base · Contract: 0xffcFd47C0FC7796e767B78732Ae761DdD92967B3 · Token: 1
-Wallet (ERC-6551): 0xb01fadeedf61e60d5dc77e7f6faf521ae715a426
+Wallet (ERC-6551): 0x7442786c11db0536f3db0535fdbced39dd428b3d
 Image: https://pixeldregsz-cmyk.github.io/sitcom-crew/images/1.webp
 Endpoint: https://pixeldregsz-cmyk.github.io/sitcom-crew/agents-endpoints/1.json
 

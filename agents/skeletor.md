@@ -1,7 +1,7 @@
 # Skeletor — Crew Agent #15
 Show: Masters of the Universe
 Chain: Base · Contract: 0xffcFd47C0FC7796e767B78732Ae761DdD92967B3 · Token: 15
-Wallet (ERC-6551): 0x9c76c365c1c26e0b2488740faaada986633b8951
+Wallet (ERC-6551): 0xdf885a12b4acc6bad19f005b9aea449392074a7e
 Image: https://pixeldregsz-cmyk.github.io/sitcom-crew/images/15.webp
 Endpoint: https://pixeldregsz-cmyk.github.io/sitcom-crew/agents-endpoints/15.json
 

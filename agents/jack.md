@@ -1,7 +1,7 @@
 # Jack — Crew Agent #3
 Show: Three's Company
 Chain: Base · Contract: 0xffcFd47C0FC7796e767B78732Ae761DdD92967B3 · Token: 3
-Wallet (ERC-6551): 0x253575e9aac83d99ba9c812d63b9aa044c4990a8
+Wallet (ERC-6551): 0x8b0314aeb1eee0523c6970b86cb0ad3b0f1cd10b
 Image: https://pixeldregsz-cmyk.github.io/sitcom-crew/images/3.webp
 Endpoint: https://pixeldregsz-cmyk.github.io/sitcom-crew/agents-endpoints/3.json
 
