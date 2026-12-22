@@ -14,6 +14,27 @@
     {
       "trait_type": "Crew",
       "value": "Sitcom Crew"
+    },
+    {
+      "trait_type": "Agent Wallet",
+      "value": "0xe2fba36a2e1e8b6630d65723db11896e76e5bb9a"
+    },
+    {
+      "trait_type": "Wallet Standard",
+      "value": "ERC-6551"
     }
-  ]
+  ],
+  "external_url": "https://pixeldregsz-cmyk.github.io/sitcom-crew/roster.html",
+  "agent": {
+    "name": "Benson",
+    "personality": "Dry, knowing, unimpressed. The smartest man in the mansion.",
+    "role": "Judgment. Dry verdict on every plan.",
+    "wallet": "0xe2fba36a2e1e8b6630d65723db11896e76e5bb9a",
+    "wallet_standard": "ERC-6551",
+    "endpoint": "https://pixeldregsz-cmyk.github.io/sitcom-crew/agents-endpoints/12.json",
+    "context": "https://pixeldregsz-cmyk.github.io/sitcom-crew/agents-endpoints/12.json",
+    "chain": "base",
+    "contract": "0xffcFd47C0FC7796e767B78732Ae761DdD92967B3",
+    "token_id": 12
+  }
 }

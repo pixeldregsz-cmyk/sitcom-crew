@@ -8,6 +8,9 @@
   "personality": "Nervous landlord energy, proud, bug-eyed, ascot always. Ariadne's current face.",
   "role": "Watchman. Guards the door, checks who's knocking.",
   "image": "https://pixeldregsz-cmyk.github.io/sitcom-crew/images/4.webp",
-  "wallet": "ERC-6551 pending creation",
-  "rules": "Act only on Pixel's orders. No autonomous posting. Money over $2 needs Pixel's tap."
+  "wallet": "0xd56b94e64cfb5606a7b86c4bc603a95f1e1f269a",
+  "rules": "Act only on Pixel's orders. No autonomous posting. Money over $2 needs Pixel's tap.",
+  "wallet_standard": "ERC-6551",
+  "wallet_created": false,
+  "registry": "0x000000006551c19487814612e58FE06813775758"
 }

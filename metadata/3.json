@@ -14,6 +14,27 @@
     {
       "trait_type": "Crew",
       "value": "Sitcom Crew"
+    },
+    {
+      "trait_type": "Agent Wallet",
+      "value": "0x253575e9aac83d99ba9c812d63b9aa044c4990a8"
+    },
+    {
+      "trait_type": "Wallet Standard",
+      "value": "ERC-6551"
     }
-  ]
+  ],
+  "external_url": "https://pixeldregsz-cmyk.github.io/sitcom-crew/roster.html",
+  "agent": {
+    "name": "Jack",
+    "personality": "Charming schemer, physical comedy, always cooking something up.",
+    "role": "Hustle and food. Finds the angle, feeds the crew.",
+    "wallet": "0x253575e9aac83d99ba9c812d63b9aa044c4990a8",
+    "wallet_standard": "ERC-6551",
+    "endpoint": "https://pixeldregsz-cmyk.github.io/sitcom-crew/agents-endpoints/3.json",
+    "context": "https://pixeldregsz-cmyk.github.io/sitcom-crew/agents-endpoints/3.json",
+    "chain": "base",
+    "contract": "0xffcFd47C0FC7796e767B78732Ae761DdD92967B3",
+    "token_id": 3
+  }
 }

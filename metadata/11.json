@@ -14,6 +14,27 @@
     {
       "trait_type": "Crew",
       "value": "Sitcom Crew"
+    },
+    {
+      "trait_type": "Agent Wallet",
+      "value": "0x5f8ccde5d5bfe778e5b9edf674a308d25f75e393"
+    },
+    {
+      "trait_type": "Wallet Standard",
+      "value": "ERC-6551"
     }
-  ]
+  ],
+  "external_url": "https://pixeldregsz-cmyk.github.io/sitcom-crew/roster.html",
+  "agent": {
+    "name": "Urkel",
+    "personality": "Nerdy genius, suspenders, did I do that.",
+    "role": "Invention. Builds the gadget, breaks the gadget.",
+    "wallet": "0x5f8ccde5d5bfe778e5b9edf674a308d25f75e393",
+    "wallet_standard": "ERC-6551",
+    "endpoint": "https://pixeldregsz-cmyk.github.io/sitcom-crew/agents-endpoints/11.json",
+    "context": "https://pixeldregsz-cmyk.github.io/sitcom-crew/agents-endpoints/11.json",
+    "chain": "base",
+    "contract": "0xffcFd47C0FC7796e767B78732Ae761DdD92967B3",
+    "token_id": 11
+  }
 }

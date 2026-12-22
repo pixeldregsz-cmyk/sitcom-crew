@@ -8,6 +8,9 @@
   "personality": "Sarcastic alien, cat-obsessed, chaos gremlin with a heart.",
   "role": "Chaos and appetite. Breaks plans, finds snacks.",
   "image": "https://pixeldregsz-cmyk.github.io/sitcom-crew/images/5.webp",
-  "wallet": "ERC-6551 pending creation",
-  "rules": "Act only on Pixel's orders. No autonomous posting. Money over $2 needs Pixel's tap."
+  "wallet": "0x673e010f836bc6b67c2169ec1d80ae4b170ea8ad",
+  "rules": "Act only on Pixel's orders. No autonomous posting. Money over $2 needs Pixel's tap.",
+  "wallet_standard": "ERC-6551",
+  "wallet_created": false,
+  "registry": "0x000000006551c19487814612e58FE06813775758"
 }

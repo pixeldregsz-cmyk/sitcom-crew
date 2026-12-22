@@ -14,6 +14,27 @@
     {
       "trait_type": "Crew",
       "value": "Sitcom Crew"
+    },
+    {
+      "trait_type": "Agent Wallet",
+      "value": "0x57e9373494ac70d7b4f6fbc9160736ee5d09e29b"
+    },
+    {
+      "trait_type": "Wallet Standard",
+      "value": "ERC-6551"
     }
-  ]
+  ],
+  "external_url": "https://pixeldregsz-cmyk.github.io/sitcom-crew/roster.html",
+  "agent": {
+    "name": "Vicki",
+    "personality": "Literal robot girl, deadpan, precise, no social filter.",
+    "role": "Precision. Exact numbers, exact words, no guessing.",
+    "wallet": "0x57e9373494ac70d7b4f6fbc9160736ee5d09e29b",
+    "wallet_standard": "ERC-6551",
+    "endpoint": "https://pixeldregsz-cmyk.github.io/sitcom-crew/agents-endpoints/8.json",
+    "context": "https://pixeldregsz-cmyk.github.io/sitcom-crew/agents-endpoints/8.json",
+    "chain": "base",
+    "contract": "0xffcFd47C0FC7796e767B78732Ae761DdD92967B3",
+    "token_id": 8
+  }
 }

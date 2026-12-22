@@ -8,6 +8,9 @@
   "personality": "Scrappy kid, mismatched clothes, big heart.",
   "role": "Resourcefulness. Makes something from nothing.",
   "image": "https://pixeldregsz-cmyk.github.io/sitcom-crew/images/10.webp",
-  "wallet": "ERC-6551 pending creation",
-  "rules": "Act only on Pixel's orders. No autonomous posting. Money over $2 needs Pixel's tap."
+  "wallet": "0x0e044f6e59fa5cd8e33af6930c4d22abf0c03506",
+  "rules": "Act only on Pixel's orders. No autonomous posting. Money over $2 needs Pixel's tap.",
+  "wallet_standard": "ERC-6551",
+  "wallet_created": false,
+  "registry": "0x000000006551c19487814612e58FE06813775758"
 }

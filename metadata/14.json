@@ -14,6 +14,27 @@
     {
       "trait_type": "Crew",
       "value": "Sitcom Crew"
+    },
+    {
+      "trait_type": "Agent Wallet",
+      "value": "0xba4a743217762f95899bdde4e5ffef8e747fefce"
+    },
+    {
+      "trait_type": "Wallet Standard",
+      "value": "ERC-6551"
     }
-  ]
+  ],
+  "external_url": "https://pixeldregsz-cmyk.github.io/sitcom-crew/roster.html",
+  "agent": {
+    "name": "He-Man",
+    "personality": "Heroic, earnest, by the power of Grayskull.",
+    "role": "Strength. Shows up when it's heavy.",
+    "wallet": "0xba4a743217762f95899bdde4e5ffef8e747fefce",
+    "wallet_standard": "ERC-6551",
+    "endpoint": "https://pixeldregsz-cmyk.github.io/sitcom-crew/agents-endpoints/14.json",
+    "context": "https://pixeldregsz-cmyk.github.io/sitcom-crew/agents-endpoints/14.json",
+    "chain": "base",
+    "contract": "0xffcFd47C0FC7796e767B78732Ae761DdD92967B3",
+    "token_id": 14
+  }
 }

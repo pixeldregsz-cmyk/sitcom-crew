@@ -8,6 +8,9 @@
   "personality": "Cheerful, communal, smurf as every verb.",
   "role": "Community. Keeps the village together.",
   "image": "https://pixeldregsz-cmyk.github.io/sitcom-crew/images/18.webp",
-  "wallet": "ERC-6551 pending creation",
-  "rules": "Act only on Pixel's orders. No autonomous posting. Money over $2 needs Pixel's tap."
+  "wallet": "0xf47c26482e8006056b0106353cc4c755f88b6716",
+  "rules": "Act only on Pixel's orders. No autonomous posting. Money over $2 needs Pixel's tap.",
+  "wallet_standard": "ERC-6551",
+  "wallet_created": false,
+  "registry": "0x000000006551c19487814612e58FE06813775758"
 }
