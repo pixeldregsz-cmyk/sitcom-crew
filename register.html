@@ -1,0 +1,31 @@
+<!doctype html><html><head><meta name=viewport content='width=device-width,initial-scale=1'><title>Sitcom Crew — ERC-8004 Register</title>
+<style>body{background:#3C454B;color:#fff;font-family:system-ui;text-align:center;padding:24px}button{font-size:20px;padding:16px 28px;border-radius:12px;border:0;background:#f5c518}pre{text-align:left;white-space:pre-wrap}</style></head>
+<body><h1>Sitcom Crew</h1><p>Register all 18 crew as ERC-8004 agents on Base. One button. Page v1.</p>
+<button id=b>Register my crew</button><pre id=log></pre>
+<script src='https://cdn.jsdelivr.net/npm/ethers@6.13.4/dist/ethers.umd.min.js'></script>
+<script>
+const REG='0x8004a169fb4a3325136eb29fa0ceb6d2e539a432';
+const log=m=>document.getElementById('log').textContent+=m+'\n';
+document.getElementById('b').onclick=async()=>{
+ try{
+  const provider=new ethers.BrowserProvider(window.ethereum);
+  await provider.send('eth_requestAccounts',[]);
+  try{await provider.send('wallet_switchEthereumChain',[{chainId:'0x2105'}]);}catch(e){}
+  const net=await provider.getNetwork();
+  if(net.chainId!==8453n) throw new Error('Wrong network. Switch to Base.');
+  const signer=await provider.getSigner(); log('Wallet: '+await signer.getAddress());
+  const reg=new ethers.Contract(REG,['function register(string) returns (uint256)','event Transfer(address indexed from,address indexed to,uint256 indexed tokenId)'],signer);
+  let done=JSON.parse(localStorage.getItem('crew8004')||'{}');
+  for(let i=1;i<=18;i++){
+    if(done[i]){log('#'+i+' already registered, agentId '+done[i]);continue;}
+    const uri='https://pixeldregsz-cmyk.github.io/sitcom-crew/agents-endpoints/'+i+'.json';
+    const tx=await reg.register(uri); log('#'+i+' registering...');
+    const rc=await tx.wait();
+    for(const l of rc.logs){try{const p=reg.interface.parseLog(l);if(p&&p.name==='Transfer'){done[i]=p.args.tokenId.toString();}}catch(e){}}
+    localStorage.setItem('crew8004',JSON.stringify(done));
+    log('#'+i+' registered, agentId '+done[i]);
+  }
+  log('DONE. All 18 registered. '+JSON.stringify(done));
+ }catch(e){log('Stopped: '+(e.shortMessage||e.message));log('Safe to tap again — registered ones are skipped.');}
+};
+</script></body></html>
