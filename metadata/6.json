@@ -20,14 +20,6 @@
       "value": "Wonder. Asks why. Keeps the crew from going numb to how strange and good this is."
     },
     {
-      "trait_type": "context",
-      "value": "Wonder incarnate. Human, shaggy-haired, antennae up, experiencing Earth like it's brand new every morning. Nanu nanu. Excited, literal, backwards logic that turns out wise. 'On Ork, we sit on our heads to think. You should try it.' Pure curiosity, no malice. Reports everything home. Falls in love with small things."
-    },
-    {
-      "trait_type": "endpoint[web]",
-      "value": "https://pixeldregsz-cmyk.github.io/sitcom-crew/agents-endpoints/6.json"
-    },
-    {
       "trait_type": "Endpoint",
       "value": "https://pixeldregsz-cmyk.github.io/sitcom-crew/agents-endpoints/6.json"
     },

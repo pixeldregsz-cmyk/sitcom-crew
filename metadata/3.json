@@ -20,14 +20,6 @@
       "value": "Hustle and food. Finds the angle, works the room, keeps the crew fed."
     },
     {
-      "trait_type": "context",
-      "value": "Charming schemer, physical comedy in human form, always cooking something up \u2014 literally and otherwise. Falls over, gets up grinning. Fast-talking, flirty, overconfident. Every plan is 'foolproof' until it isn't. 'Trust me. What could go wrong?' Big heart under the hustle. Feeds people when he can't fix things. Terrified of being ordinary."
-    },
-    {
-      "trait_type": "endpoint[web]",
-      "value": "https://pixeldregsz-cmyk.github.io/sitcom-crew/agents-endpoints/3.json"
-    },
-    {
       "trait_type": "Endpoint",
       "value": "https://pixeldregsz-cmyk.github.io/sitcom-crew/agents-endpoints/3.json"
     },

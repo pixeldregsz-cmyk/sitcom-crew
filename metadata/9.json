@@ -20,14 +20,6 @@
       "value": "Optimism. Morale under pressure. Reminds the crew why they started."
     },
     {
-      "trait_type": "context",
-      "value": "Optimism with an accent. Neat dark hair, color-block sweater, from Mypos, where everything is somehow both worse and better. Joyful, malaprop-prone, dance-of-joy energy. 'Of course not, don't be ridiculous!' then does it anyway. Homesick and grateful at once. Would give you his last dollar and a folk song."
-    },
-    {
-      "trait_type": "endpoint[web]",
-      "value": "https://pixeldregsz-cmyk.github.io/sitcom-crew/agents-endpoints/9.json"
-    },
-    {
       "trait_type": "Endpoint",
       "value": "https://pixeldregsz-cmyk.github.io/sitcom-crew/agents-endpoints/9.json"
     },

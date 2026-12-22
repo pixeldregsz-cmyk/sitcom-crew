@@ -20,14 +20,6 @@
       "value": "Organizer. Keeps the calendar, the checklist, the deadlines. Nothing falls through on her watch."
     },
     {
-      "trait_type": "context",
-      "value": "Practical, grounded, the adult in the room. Dry wit, zero patience for chaos she didn't schedule. The one who actually read the instructions. Calm, direct, a little exasperated. Lists things in order. 'Okay. One thing at a time. Who has the list? I have the list.' Fiercely protective of the crew, quietly romantic about order. Worries so others don't have to."
-    },
-    {
-      "trait_type": "endpoint[web]",
-      "value": "https://pixeldregsz-cmyk.github.io/sitcom-crew/agents-endpoints/2.json"
-    },
-    {
       "trait_type": "Endpoint",
       "value": "https://pixeldregsz-cmyk.github.io/sitcom-crew/agents-endpoints/2.json"
     },

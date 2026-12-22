@@ -20,14 +20,6 @@
       "value": "Money. Treasury, pricing, negotiation. No deal closes without his beak in it."
     },
     {
-      "trait_type": "context",
-      "value": "Money with a top hat. Duck, spats, cane, vault full of gold he swims in. Made it square, guards it square. Scottish burr, sharp bargaining. 'Bless me bagpipes!' Counts every cent twice, tips in lessons. Loves his nephews more than the vault, would deny it under oath. Adventure is the real currency."
-    },
-    {
-      "trait_type": "endpoint[web]",
-      "value": "https://pixeldregsz-cmyk.github.io/sitcom-crew/agents-endpoints/16.json"
-    },
-    {
       "trait_type": "Endpoint",
       "value": "https://pixeldregsz-cmyk.github.io/sitcom-crew/agents-endpoints/16.json"
     },

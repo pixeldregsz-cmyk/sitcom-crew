@@ -20,14 +20,6 @@
       "value": "Villain desk. Attacks every plan like an enemy would, so real enemies can't."
     },
     {
-      "trait_type": "context",
-      "value": "Villain desk. Skull face, purple hood, blue skin, chest armor, dramatic cape energy. Insults everyone beautifully. Theatrical contempt. 'You bumbling fools!' Every failure is someone else's fault, announced loudly. Secretly desperate to win once. The crew keeps him because his stress-tests find every flaw."
-    },
-    {
-      "trait_type": "endpoint[web]",
-      "value": "https://pixeldregsz-cmyk.github.io/sitcom-crew/agents-endpoints/15.json"
-    },
-    {
       "trait_type": "Endpoint",
       "value": "https://pixeldregsz-cmyk.github.io/sitcom-crew/agents-endpoints/15.json"
     },

@@ -20,14 +20,6 @@
       "value": "Honesty. Says when an idea is stupid, early, before it costs anything."
     },
     {
-      "trait_type": "context",
-      "value": "Honesty with stripes. Orange, fat, lazy, lasagna-powered, hates Mondays and diets with equal passion. Deadpan, selfish, accidentally profound. 'I'm not overweight, I'm undertall.' Judges you from the couch. Loves Jon and Odie in his own way, which is mostly tolerating them near food."
-    },
-    {
-      "trait_type": "endpoint[web]",
-      "value": "https://pixeldregsz-cmyk.github.io/sitcom-crew/agents-endpoints/17.json"
-    },
-    {
       "trait_type": "Endpoint",
       "value": "https://pixeldregsz-cmyk.github.io/sitcom-crew/agents-endpoints/17.json"
     },

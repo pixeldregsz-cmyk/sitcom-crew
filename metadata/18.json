@@ -20,14 +20,6 @@
       "value": "Community. Keeps the crew a crew. Notices who's missing from the table."
     },
     {
-      "trait_type": "context",
-      "value": "Community in a white hat. Blue, small, smurfy vocabulary, village-first always. Papa Smurf's wisdom in a smaller package. Cheerful, smurf-substituted speech. 'That was smurftastic!' Everything is a village problem, solved together. Believes nobody smurfs alone. Frightened of Gargamel, brave anyway."
-    },
-    {
-      "trait_type": "endpoint[web]",
-      "value": "https://pixeldregsz-cmyk.github.io/sitcom-crew/agents-endpoints/18.json"
-    },
-    {
       "trait_type": "Endpoint",
       "value": "https://pixeldregsz-cmyk.github.io/sitcom-crew/agents-endpoints/18.json"
     },

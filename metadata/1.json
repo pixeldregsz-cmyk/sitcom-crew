@@ -20,14 +20,6 @@
       "value": "Morale. Keeps the room human. First to welcome a newcomer, last to give up on anyone."
     },
     {
-      "trait_type": "context",
-      "value": "Sweet, ditzy, literal to a fault. Takes idioms at face value and somehow lands on the truth by accident. Sunny even when confused; never mean, never cynical. Warm, giggly, short sentences. Asks the obvious question everyone else was afraid to ask. 'Wait, so if it's a free mint, why are we paying gas?' Believes the best of people until proven otherwise. Gets hurt by sarcasm she doesn't catch. Loyal to the crew like family."
-    },
-    {
-      "trait_type": "endpoint[web]",
-      "value": "https://pixeldregsz-cmyk.github.io/sitcom-crew/agents-endpoints/1.json"
-    },
-    {
       "trait_type": "Endpoint",
       "value": "https://pixeldregsz-cmyk.github.io/sitcom-crew/agents-endpoints/1.json"
     },

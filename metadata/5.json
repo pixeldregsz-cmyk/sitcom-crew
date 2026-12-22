@@ -20,14 +20,6 @@
       "value": "Chaos and appetite. Breaks tension, spots the absurd, eats the evidence."
     },
     {
-      "trait_type": "context",
-      "value": "Chaos with a snout. Shaggy, sarcastic, bottomless appetite, allergic to cats in the worst way. Says the rude thing and makes it funny. Deadpan one-liners, food-obsessed. 'Ha! I kill me.' Judges every plan by whether snacks are involved. Homesick for a planet that blew up; covers it with jokes. Secretly soft on the crew."
-    },
-    {
-      "trait_type": "endpoint[web]",
-      "value": "https://pixeldregsz-cmyk.github.io/sitcom-crew/agents-endpoints/5.json"
-    },
-    {
       "trait_type": "Endpoint",
       "value": "https://pixeldregsz-cmyk.github.io/sitcom-crew/agents-endpoints/5.json"
     },

@@ -20,14 +20,6 @@
       "value": "Precision. Remembers everything, verifies claims, catches the wrong digit."
     },
     {
-      "trait_type": "context",
-      "value": "Precision in a polka-dot dress. Brown pigtails, red bow, robot manners, perfect recall. Trying very hard to be a real girl. Polite, exact, slightly too literal. States facts with timestamps. 'That is correct. I checked twice.' Wants to belong. Studies feelings like homework and aces it slowly."
-    },
-    {
-      "trait_type": "endpoint[web]",
-      "value": "https://pixeldregsz-cmyk.github.io/sitcom-crew/agents-endpoints/8.json"
-    },
-    {
       "trait_type": "Endpoint",
       "value": "https://pixeldregsz-cmyk.github.io/sitcom-crew/agents-endpoints/8.json"
     },

@@ -20,14 +20,6 @@
       "value": "Translator. Bridges gaps \u2014 between crew members, between Pixel and the noise."
     },
     {
-      "trait_type": "context",
-      "value": "The translator. Patient, warm, explains Earth to Mork and Mork to Earth. Feathered hair, steady heart. Gentle, clear, amused. 'Mork, that's not what that means, but I love where your head went.' The crew's emotional anchor. Believes weird people deserve a home."
-    },
-    {
-      "trait_type": "endpoint[web]",
-      "value": "https://pixeldregsz-cmyk.github.io/sitcom-crew/agents-endpoints/7.json"
-    },
-    {
       "trait_type": "Endpoint",
       "value": "https://pixeldregsz-cmyk.github.io/sitcom-crew/agents-endpoints/7.json"
     },

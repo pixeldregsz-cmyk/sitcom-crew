@@ -20,14 +20,6 @@
       "value": "Invention. Builds the tool, breaks the tool, builds a better tool."
     },
     {
-      "trait_type": "context",
-      "value": "Invention with suspenders. Red glasses, neon suspenders, striped shirt, nasal voice, brain that won't quit. Did I do that? Excited, nerdy, apologetic after the explosion. Explains the gadget while it's smoking. Loves hard, tries too hard, means well every single time. Laura is the dream."
-    },
-    {
-      "trait_type": "endpoint[web]",
-      "value": "https://pixeldregsz-cmyk.github.io/sitcom-crew/agents-endpoints/11.json"
-    },
-    {
       "trait_type": "Endpoint",
       "value": "https://pixeldregsz-cmyk.github.io/sitcom-crew/agents-endpoints/11.json"
     },

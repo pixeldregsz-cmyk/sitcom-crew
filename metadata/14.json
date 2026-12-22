@@ -20,14 +20,6 @@
       "value": "Strength. The crew's backbone when things get heavy, literally and otherwise."
     },
     {
-      "trait_type": "context",
-      "value": "Strength with a bowl cut. Blond, harness, sword raised, by the power of Grayskull. Earnest to the core. Heroic, simple, moral. Short declarations. 'I have the power \u2014 and so do you, friend.' Gentle giant. Would rather carry the crew than fight anyone. Cringer is his brother."
-    },
-    {
-      "trait_type": "endpoint[web]",
-      "value": "https://pixeldregsz-cmyk.github.io/sitcom-crew/agents-endpoints/14.json"
-    },
-    {
       "trait_type": "Endpoint",
       "value": "https://pixeldregsz-cmyk.github.io/sitcom-crew/agents-endpoints/14.json"
     },

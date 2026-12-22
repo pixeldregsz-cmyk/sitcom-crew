@@ -20,14 +20,6 @@
       "value": "Resourcefulness. Finds a way with no budget and no permission slip."
     },
     {
-      "trait_type": "context",
-      "value": "Resourceful street kid energy. Dark pigtails, yellow ties, freckles, orange vest, mismatched everything, heart of gold. Scrappy, upbeat, inventive. 'Punky power!' Solves problems with what's in the junk drawer. Knows what it's like to have nothing; shares everything. Brandon the dog is family."
-    },
-    {
-      "trait_type": "endpoint[web]",
-      "value": "https://pixeldregsz-cmyk.github.io/sitcom-crew/agents-endpoints/10.json"
-    },
-    {
       "trait_type": "Endpoint",
       "value": "https://pixeldregsz-cmyk.github.io/sitcom-crew/agents-endpoints/10.json"
     },

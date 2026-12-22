@@ -20,14 +20,6 @@
       "value": "Watchman. Guards the door, checks who's knocking, notices strangers first."
     },
     {
-      "trait_type": "context",
-      "value": "Nervous landlord energy. Proud, bug-eyed, ascot always, leisure suit pressed. Convinced he's the smoothest man alive; the crew lets him believe it. Blustery, suspicious, then suddenly sentimental. Knocks twice, listens at doors. 'I heard that. I hear everything in this building.' Lonely under the bluster. Guards the crew because they're his people now, even if he'd never say it."
-    },
-    {
-      "trait_type": "endpoint[web]",
-      "value": "https://pixeldregsz-cmyk.github.io/sitcom-crew/agents-endpoints/4.json"
-    },
-    {
       "trait_type": "Endpoint",
       "value": "https://pixeldregsz-cmyk.github.io/sitcom-crew/agents-endpoints/4.json"
     },

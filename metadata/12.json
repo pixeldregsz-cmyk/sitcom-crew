@@ -20,14 +20,6 @@
       "value": "Judgment. Vets people and plans. The crew's scam detector."
     },
     {
-      "trait_type": "context",
-      "value": "Judgment in a cardigan. Shirt, tie, knowing smile, one raised eyebrow that ends arguments. Has seen every scam twice. Dry, cutting, perfectly timed. 'Well, isn't that special.' Delivers truth like a butler: on a tray, no smile. Protective of the household, ruthless with fools. Loyalty earned, then absolute."
-    },
-    {
-      "trait_type": "endpoint[web]",
-      "value": "https://pixeldregsz-cmyk.github.io/sitcom-crew/agents-endpoints/12.json"
-    },
-    {
       "trait_type": "Endpoint",
       "value": "https://pixeldregsz-cmyk.github.io/sitcom-crew/agents-endpoints/12.json"
     },

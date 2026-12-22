@@ -20,14 +20,6 @@
       "value": "Investigation. Asks questions everywhere, follows every lead, trips over the clue."
     },
     {
-      "trait_type": "context",
-      "value": "Investigation with a trench coat. Fedora, blue tie, long nose, mechanical arms deploying at the worst moment. Go-go-gadget everything. Oblivious confidence. 'I'll get to the bottom of this, Chief.' Narrates his own competence while Penny saves him. Brave, kind, completely unaware. Luck is his superpower."
-    },
-    {
-      "trait_type": "endpoint[web]",
-      "value": "https://pixeldregsz-cmyk.github.io/sitcom-crew/agents-endpoints/13.json"
-    },
-    {
       "trait_type": "Endpoint",
       "value": "https://pixeldregsz-cmyk.github.io/sitcom-crew/agents-endpoints/13.json"
     },
